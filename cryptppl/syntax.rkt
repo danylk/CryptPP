@@ -54,6 +54,6 @@
 ;; - (sliceE CryptPPL Natural Natural)
 ;; - (liftE (Natural ... -> (U Natural Boolean)) (Listof CryptPPL))
 ;; - (uniformE PositiveInteger)
-;; - (observeE CryptPPL)          conditions on a Boolean; returns #t
+;; - (observeE CryptPPL)        
 ;; Interpretation: A high-level syntax, probabilistic program.
 ;; Wherever a number is expected, a Boolean counts as 0 (#f) or 1 (#t).
